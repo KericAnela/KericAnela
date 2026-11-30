@@ -4,7 +4,7 @@ I'm an IT student focused on cybersecurity and quality assurance, while also tin
 
 - Systems and Scripting: Python, C, PowerShell, Bash, Ruby
 - Web Development: HTML, CSS, JavaScript, TypeScript, SQL, Expo
-- Testing and Security: Ghidra, Wireshark, Postman, Nmap
+- Testing and Security: Ghidra, Wireshark, Postman, Nmap, Volatility, Autopsy
 - AI Workflows: Google Gemini, GitHub Copilot
 
 If you're interested, I have a [LinkedIn](https://www.linkedin.com/in/anela-keric) too.
