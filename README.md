@@ -1,10 +1,16 @@
 ## Hello! :)
 
-I'm an IT student focused on cybersecurity and quality assurance, while also tinkering with old technology in my spare time (such as with my Windows XP machine). Outside of that, I just enjoy experimenting with different languages and building random projects to see how things work.
+I'm an IT student focused on cybersecurity and quality assurance, while spending my spare time tinkering with old technology (like my Windows XP machine). 
 
-- Systems and Scripting: Python, C, PowerShell, Bash, Ruby
-- Web Development: HTML, CSS, JavaScript, TypeScript, SQL, Expo
-- Testing and Security: Ghidra, Wireshark, Postman, Nmap, Volatility, Autopsy
-- AI Workflows: Google Gemini, GitHub Copilot
+Outside of that, I just enjoy experimenting with different languages and building random projects to see how things work.
 
-If you're interested, I have a [LinkedIn](https://www.linkedin.com/in/anela-keric) too.
+```text
+toolkit/
+├── systems_and_scripting/   # Python, C, PowerShell, Bash, Ruby
+├── web_and_apps/            # HTML, CSS, JavaScript, TypeScript, SQL, Expo
+├── forensics_and_reversing/ # Ghidra, Volatility, Autopsy
+├── network_and_qa/          # Wireshark, Nmap, Postman
+└── ai_workflows/            # Google Gemini, GitHub Copilot
+```
+
+If you're interested, I also have a [blog](kericanela.github.io) for more practical CS and QA work, as well as a [LinkedIn](www.linkedin.com/in/anela-keric)!
