@@ -13,4 +13,4 @@ toolkit/
 └── ai_workflows/            # Google Gemini, GitHub Copilot
 ```
 
-If you're interested, I also have a [blog](kericanela.github.io) for more practical CS and QA work, as well as a [LinkedIn](www.linkedin.com/in/anela-keric)!
+If you're interested, I also have a [blog](https://kericanela.github.io) for more practical CS and QA work, as well as a [LinkedIn](https://www.linkedin.com/in/anela-keric)!
