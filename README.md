@@ -6,8 +6,8 @@ Outside of that, I just enjoy experimenting with different languages and buildin
 
 ```text
 toolkit/
-├── systems_and_scripting/   # Python, C, PowerShell, Bash, Ruby
-├── web_and_apps/            # TypeScript, SQL, Expo
+├── systems_and_scripting/   # Python, C, PowerShell, Bash
+├── web_and_apps/            # SQL
 ├── forensics_and_reversing/ # Ghidra, Volatility, Autopsy
 ├── network_and_qa/          # Wireshark, Nmap, Postman
 ├── ai_workflows/            # Google Gemini, GitHub Copilot
